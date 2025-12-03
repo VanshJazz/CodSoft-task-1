@@ -1,4 +1,4 @@
-/* General Reset */
+
 * {
     margin: 0;
     padding: 0;
@@ -11,7 +11,7 @@ body {
     color: #333;
 }
 
-/* Layout Utility */
+
 .container {
     max-width: 1100px;
     margin: 0 auto;
@@ -30,7 +30,7 @@ body {
     background-color: #f4f4f4;
 }
 
-/* Header */
+
 .header {
     background: #333;
     color: #fff;
@@ -51,7 +51,7 @@ body {
     color: #ccc;
 }
 
-/* About Section */
+
 .about-content {
     display: flex;
     align-items: center;
@@ -61,12 +61,12 @@ body {
 .profile-img {
     width: 200px;
     height: 200px;
-    border-radius: 50%; /* Makes the image circular */
+    border-radius: 50%; 
     object-fit: cover;
     border: 5px solid #333;
 }
 
-/* Skills Section */
+
 .skills-list {
     list-style: none;
     display: flex;
@@ -83,7 +83,6 @@ body {
     border-radius: 5px;
 }
 
-/* Projects Section */
 .project-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -106,7 +105,7 @@ body {
     object-fit: cover;
 }
 
-/* Buttons */
+
 .btn {
     display: inline-block;
     background: #333;
@@ -121,7 +120,7 @@ body {
     background: #555;
 }
 
-/* Footer */
+
 footer {
     background: #222;
     color: #fff;
